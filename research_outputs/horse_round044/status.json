@@ -19,9 +19,9 @@
     "capability": "HorseRacing.ScheduleAwarePreoffCapture",
     "status": "VALIDATED",
     "capture_mode": "SCHEDULE_AWARE_DAILY_ROLLOVER",
-    "active_date": "2026-12-01",
-    "last_run_utc": "2026-12-01T10:59:06.378849+00:00",
-    "schedule_plan": "research_outputs/horse_round043/schedule_plans/2026-12-01.json",
+    "active_date": "2026-12-03",
+    "last_run_utc": "2026-12-03T10:37:13.665058+00:00",
+    "schedule_plan": "research_outputs/horse_round043/schedule_plans/2026-12-03.json",
     "target_offsets_minutes": [
       30,
       15,
@@ -35,14 +35,14 @@
       "target_capture_counts": {}
     },
     "cumulative": {
-      "snapshot_count": 1120,
-      "captured_market_count": 828,
+      "snapshot_count": 1122,
+      "captured_market_count": 829,
       "target_capture_counts": {
-        "T-1": 191,
+        "T-1": 192,
         "T-10": 246,
         "T-15": 229,
         "T-30": 224,
-        "T-5": 230
+        "T-5": 231
       },
       "live_model_price_seen": true,
       "fifteen_min_price_seen": true
