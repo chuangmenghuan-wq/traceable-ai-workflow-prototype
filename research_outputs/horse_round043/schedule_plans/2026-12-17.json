@@ -3,7 +3,7 @@
   "capability": "HorseRacing.ScheduleAwarePreoffCapture",
   "mode": "SCHEDULE_AWARE",
   "target_date": "2026-12-17",
-  "generated_at_utc": "2026-12-16T23:30:08.553853+00:00",
+  "generated_at_utc": "2026-12-17T03:28:00.906061+00:00",
   "targets": [
     "T-30",
     "T-15",
@@ -123,21 +123,6 @@
       "event_name": "PINJARRA",
       "market_id": "1.266906997",
       "market_name": "R1 1200m 3yo",
-      "scheduled_start_utc": "2026-12-17T06:42:00+00:00",
-      "scheduled_start_adelaide": "2026-12-17T17:12:00+10:30",
-      "capture_targets": {
-        "T-30": "2026-12-17T06:12:00+00:00",
-        "T-15": "2026-12-17T06:27:00+00:00",
-        "T-10": "2026-12-17T06:32:00+00:00",
-        "T-5": "2026-12-17T06:37:00+00:00",
-        "T-1": "2026-12-17T06:41:00+00:00"
-      }
-    },
-    {
-      "event_id": 36439285,
-      "event_name": "PINJARRA",
-      "market_id": "1.266907001",
-      "market_name": "R2 1300m Mdn",
       "scheduled_start_utc": "2026-12-17T07:18:00+00:00",
       "scheduled_start_adelaide": "2026-12-17T17:48:00+10:30",
       "capture_targets": {
@@ -151,8 +136,8 @@
     {
       "event_id": 36439285,
       "event_name": "PINJARRA",
-      "market_id": "1.266907005",
-      "market_name": "R3 1600m Mdn",
+      "market_id": "1.266907001",
+      "market_name": "R2 1300m Mdn",
       "scheduled_start_utc": "2026-12-17T07:49:00+00:00",
       "scheduled_start_adelaide": "2026-12-17T18:19:00+10:30",
       "capture_targets": {
@@ -166,8 +151,8 @@
     {
       "event_id": 36439285,
       "event_name": "PINJARRA",
-      "market_id": "1.266907009",
-      "market_name": "R4 1000m Mdn",
+      "market_id": "1.266907005",
+      "market_name": "R3 1600m Mdn",
       "scheduled_start_utc": "2026-12-17T08:19:00+00:00",
       "scheduled_start_adelaide": "2026-12-17T18:49:00+10:30",
       "capture_targets": {
@@ -181,8 +166,8 @@
     {
       "event_id": 36439285,
       "event_name": "PINJARRA",
-      "market_id": "1.266907013",
-      "market_name": "R5 1000m CL5",
+      "market_id": "1.266907009",
+      "market_name": "R4 1000m Mdn",
       "scheduled_start_utc": "2026-12-17T08:58:00+00:00",
       "scheduled_start_adelaide": "2026-12-17T19:28:00+10:30",
       "capture_targets": {
@@ -196,8 +181,8 @@
     {
       "event_id": 36439285,
       "event_name": "PINJARRA",
-      "market_id": "1.266907017",
-      "market_name": "R6 1600m CL1",
+      "market_id": "1.266907013",
+      "market_name": "R5 1000m CL5",
       "scheduled_start_utc": "2026-12-17T09:31:00+00:00",
       "scheduled_start_adelaide": "2026-12-17T20:01:00+10:30",
       "capture_targets": {
@@ -211,8 +196,8 @@
     {
       "event_id": 36439285,
       "event_name": "PINJARRA",
-      "market_id": "1.266907021",
-      "market_name": "R7 1409m CL3",
+      "market_id": "1.266907017",
+      "market_name": "R6 1600m CL1",
       "scheduled_start_utc": "2026-12-17T10:03:00+00:00",
       "scheduled_start_adelaide": "2026-12-17T20:33:00+10:30",
       "capture_targets": {
@@ -221,6 +206,21 @@
         "T-10": "2026-12-17T09:53:00+00:00",
         "T-5": "2026-12-17T09:58:00+00:00",
         "T-1": "2026-12-17T10:02:00+00:00"
+      }
+    },
+    {
+      "event_id": 36439285,
+      "event_name": "PINJARRA",
+      "market_id": "1.266907021",
+      "market_name": "R7 1409m CL3",
+      "scheduled_start_utc": "2026-12-17T10:34:00+00:00",
+      "scheduled_start_adelaide": "2026-12-17T21:04:00+10:30",
+      "capture_targets": {
+        "T-30": "2026-12-17T10:04:00+00:00",
+        "T-15": "2026-12-17T10:19:00+00:00",
+        "T-10": "2026-12-17T10:24:00+00:00",
+        "T-5": "2026-12-17T10:29:00+00:00",
+        "T-1": "2026-12-17T10:33:00+00:00"
       }
     },
     {
