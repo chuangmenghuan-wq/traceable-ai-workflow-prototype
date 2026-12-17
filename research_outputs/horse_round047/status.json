@@ -5,9 +5,9 @@
   "paper_only": true,
   "real_betting_allowed": false,
   "strategy_tuning": false,
-  "ledger_rows": 34,
+  "ledger_rows": 35,
   "settled_rows": 34,
-  "pending_rows": 0,
+  "pending_rows": 1,
   "dates_observed": [
     "2026-08-12",
     "2026-08-15",
@@ -35,7 +35,8 @@
     "2026-11-15",
     "2026-11-16",
     "2026-11-17",
-    "2026-11-26"
+    "2026-11-26",
+    "2026-12-17"
   ],
   "per_state": {
     "NSW": {
@@ -95,15 +96,15 @@
       "roi_on_liability_pct": -6.89655172413793
     },
     "UNKNOWN": {
-      "candidates": 7,
+      "candidates": 8,
       "settled": 7,
-      "pending": 0,
+      "pending": 1,
       "lay_wins": 5,
       "lay_losses": 2,
       "profit_units": 0.4099999999999999,
       "liability_units": 17.49,
       "first_date": "2026-08-15",
-      "last_date": "2026-11-06",
+      "last_date": "2026-12-17",
       "lay_win_rate_pct": 71.42857142857143,
       "pot_on_lay_stake_pct": 5.857142857142856,
       "roi_on_liability_pct": 2.3441966838193253
