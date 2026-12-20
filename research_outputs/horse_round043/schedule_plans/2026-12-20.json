@@ -3,7 +3,7 @@
   "capability": "HorseRacing.ScheduleAwarePreoffCapture",
   "mode": "SCHEDULE_AWARE",
   "target_date": "2026-12-20",
-  "generated_at_utc": "2026-12-20T00:45:35.491953+00:00",
+  "generated_at_utc": "2026-12-20T05:42:21.259667+00:00",
   "targets": [
     "T-30",
     "T-15",
@@ -11,7 +11,7 @@
     "T-5",
     "T-1"
   ],
-  "market_count": 62,
+  "market_count": 59,
   "markets": [
     {
       "event_id": 36449764,
@@ -236,51 +236,6 @@
         "T-10": "2026-12-20T06:20:00+00:00",
         "T-5": "2026-12-20T06:25:00+00:00",
         "T-1": "2026-12-20T06:29:00+00:00"
-      }
-    },
-    {
-      "event_id": 36449706,
-      "event_name": "GORE",
-      "market_id": "1.267035026",
-      "market_name": "R1 2000m Mdn",
-      "scheduled_start_utc": "2026-12-19T23:30:00+00:00",
-      "scheduled_start_adelaide": "2026-12-20T10:00:00+10:30",
-      "capture_targets": {
-        "T-30": "2026-12-19T23:00:00+00:00",
-        "T-15": "2026-12-19T23:15:00+00:00",
-        "T-10": "2026-12-19T23:20:00+00:00",
-        "T-5": "2026-12-19T23:25:00+00:00",
-        "T-1": "2026-12-19T23:29:00+00:00"
-      }
-    },
-    {
-      "event_id": 36449706,
-      "event_name": "GORE",
-      "market_id": "1.267035028",
-      "market_name": "R2 2000m Hcap",
-      "scheduled_start_utc": "2026-12-20T00:05:00+00:00",
-      "scheduled_start_adelaide": "2026-12-20T10:35:00+10:30",
-      "capture_targets": {
-        "T-30": "2026-12-19T23:35:00+00:00",
-        "T-15": "2026-12-19T23:50:00+00:00",
-        "T-10": "2026-12-19T23:55:00+00:00",
-        "T-5": "2026-12-20T00:00:00+00:00",
-        "T-1": "2026-12-20T00:04:00+00:00"
-      }
-    },
-    {
-      "event_id": 36449706,
-      "event_name": "GORE",
-      "market_id": "1.267035030",
-      "market_name": "R3 1335m Mdn",
-      "scheduled_start_utc": "2026-12-20T00:40:00+00:00",
-      "scheduled_start_adelaide": "2026-12-20T11:10:00+10:30",
-      "capture_targets": {
-        "T-30": "2026-12-20T00:10:00+00:00",
-        "T-15": "2026-12-20T00:25:00+00:00",
-        "T-10": "2026-12-20T00:30:00+00:00",
-        "T-5": "2026-12-20T00:35:00+00:00",
-        "T-1": "2026-12-20T00:39:00+00:00"
       }
     },
     {
@@ -843,21 +798,6 @@
       "event_name": "TAREE",
       "market_id": "1.267032769",
       "market_name": "R1 1007m Mdn",
-      "scheduled_start_utc": "2026-12-20T02:50:00+00:00",
-      "scheduled_start_adelaide": "2026-12-20T13:20:00+10:30",
-      "capture_targets": {
-        "T-30": "2026-12-20T02:20:00+00:00",
-        "T-15": "2026-12-20T02:35:00+00:00",
-        "T-10": "2026-12-20T02:40:00+00:00",
-        "T-5": "2026-12-20T02:45:00+00:00",
-        "T-1": "2026-12-20T02:49:00+00:00"
-      }
-    },
-    {
-      "event_id": 36449608,
-      "event_name": "TAREE",
-      "market_id": "1.267032772",
-      "market_name": "R2 1312m Mdn",
       "scheduled_start_utc": "2026-12-20T03:25:00+00:00",
       "scheduled_start_adelaide": "2026-12-20T13:55:00+10:30",
       "capture_targets": {
@@ -871,8 +811,8 @@
     {
       "event_id": 36449608,
       "event_name": "TAREE",
-      "market_id": "1.267032775",
-      "market_name": "R3 1007m Hcap",
+      "market_id": "1.267032772",
+      "market_name": "R2 1312m Mdn",
       "scheduled_start_utc": "2026-12-20T04:00:00+00:00",
       "scheduled_start_adelaide": "2026-12-20T14:30:00+10:30",
       "capture_targets": {
@@ -886,8 +826,8 @@
     {
       "event_id": 36449608,
       "event_name": "TAREE",
-      "market_id": "1.267032778",
-      "market_name": "R4 1614m CL1",
+      "market_id": "1.267032775",
+      "market_name": "R3 1007m Hcap",
       "scheduled_start_utc": "2026-12-20T04:35:00+00:00",
       "scheduled_start_adelaide": "2026-12-20T15:05:00+10:30",
       "capture_targets": {
@@ -901,8 +841,8 @@
     {
       "event_id": 36449608,
       "event_name": "TAREE",
-      "market_id": "1.267032781",
-      "market_name": "R5 1312m CL1",
+      "market_id": "1.267032778",
+      "market_name": "R4 1614m CL1",
       "scheduled_start_utc": "2026-12-20T05:10:00+00:00",
       "scheduled_start_adelaide": "2026-12-20T15:40:00+10:30",
       "capture_targets": {
@@ -916,8 +856,8 @@
     {
       "event_id": 36449608,
       "event_name": "TAREE",
-      "market_id": "1.267032784",
-      "market_name": "R6 1614m Hcap",
+      "market_id": "1.267032781",
+      "market_name": "R5 1312m CL1",
       "scheduled_start_utc": "2026-12-20T05:45:00+00:00",
       "scheduled_start_adelaide": "2026-12-20T16:15:00+10:30",
       "capture_targets": {
@@ -931,8 +871,8 @@
     {
       "event_id": 36449608,
       "event_name": "TAREE",
-      "market_id": "1.267032787",
-      "market_name": "R7 1262m Hcap",
+      "market_id": "1.267032784",
+      "market_name": "R6 1614m Hcap",
       "scheduled_start_utc": "2026-12-20T06:20:00+00:00",
       "scheduled_start_adelaide": "2026-12-20T16:50:00+10:30",
       "capture_targets": {
@@ -941,6 +881,21 @@
         "T-10": "2026-12-20T06:10:00+00:00",
         "T-5": "2026-12-20T06:15:00+00:00",
         "T-1": "2026-12-20T06:19:00+00:00"
+      }
+    },
+    {
+      "event_id": 36449608,
+      "event_name": "TAREE",
+      "market_id": "1.267032787",
+      "market_name": "R7 1262m Hcap",
+      "scheduled_start_utc": "2026-12-20T06:55:00+00:00",
+      "scheduled_start_adelaide": "2026-12-20T17:25:00+10:30",
+      "capture_targets": {
+        "T-30": "2026-12-20T06:25:00+00:00",
+        "T-15": "2026-12-20T06:40:00+00:00",
+        "T-10": "2026-12-20T06:45:00+00:00",
+        "T-5": "2026-12-20T06:50:00+00:00",
+        "T-1": "2026-12-20T06:54:00+00:00"
       }
     }
   ],
