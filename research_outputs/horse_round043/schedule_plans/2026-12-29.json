@@ -3,7 +3,7 @@
   "capability": "HorseRacing.ScheduleAwarePreoffCapture",
   "mode": "SCHEDULE_AWARE",
   "target_date": "2026-12-29",
-  "generated_at_utc": "2026-12-29T00:42:32.115213+00:00",
+  "generated_at_utc": "2026-12-29T07:41:22.485276+00:00",
   "targets": [
     "T-30",
     "T-15",
@@ -123,36 +123,6 @@
       "event_name": "COROWA",
       "market_id": "1.267319383",
       "market_name": "R3 1200m Mdn",
-      "scheduled_start_utc": "2026-12-29T01:10:00+00:00",
-      "scheduled_start_adelaide": "2026-12-29T11:40:00+10:30",
-      "capture_targets": {
-        "T-30": "2026-12-29T00:40:00+00:00",
-        "T-15": "2026-12-29T00:55:00+00:00",
-        "T-10": "2026-12-29T01:00:00+00:00",
-        "T-5": "2026-12-29T01:05:00+00:00",
-        "T-1": "2026-12-29T01:09:00+00:00"
-      }
-    },
-    {
-      "event_id": 36474780,
-      "event_name": "COROWA",
-      "market_id": "1.267319386",
-      "market_name": "R4 1600m CL1",
-      "scheduled_start_utc": "2026-12-29T01:40:00+00:00",
-      "scheduled_start_adelaide": "2026-12-29T12:10:00+10:30",
-      "capture_targets": {
-        "T-30": "2026-12-29T01:10:00+00:00",
-        "T-15": "2026-12-29T01:25:00+00:00",
-        "T-10": "2026-12-29T01:30:00+00:00",
-        "T-5": "2026-12-29T01:35:00+00:00",
-        "T-1": "2026-12-29T01:39:00+00:00"
-      }
-    },
-    {
-      "event_id": 36474780,
-      "event_name": "COROWA",
-      "market_id": "1.267319389",
-      "market_name": "R5 1400m Hcap",
       "scheduled_start_utc": "2026-12-29T02:10:00+00:00",
       "scheduled_start_adelaide": "2026-12-29T12:40:00+10:30",
       "capture_targets": {
@@ -166,8 +136,8 @@
     {
       "event_id": 36474780,
       "event_name": "COROWA",
-      "market_id": "1.267319392",
-      "market_name": "R6 1400m Hcap",
+      "market_id": "1.267319386",
+      "market_name": "R4 1600m CL1",
       "scheduled_start_utc": "2026-12-29T02:40:00+00:00",
       "scheduled_start_adelaide": "2026-12-29T13:10:00+10:30",
       "capture_targets": {
@@ -181,8 +151,8 @@
     {
       "event_id": 36474780,
       "event_name": "COROWA",
-      "market_id": "1.267319395",
-      "market_name": "R7 1200m Hcap",
+      "market_id": "1.267319389",
+      "market_name": "R5 1400m Hcap",
       "scheduled_start_utc": "2026-12-29T03:10:00+00:00",
       "scheduled_start_adelaide": "2026-12-29T13:40:00+10:30",
       "capture_targets": {
@@ -194,25 +164,40 @@
       }
     },
     {
-      "event_id": 36474785,
-      "event_name": "GOSFORD",
-      "market_id": "1.267319398",
-      "market_name": "R1 1100m Mdn",
-      "scheduled_start_utc": "2026-12-29T02:20:00+00:00",
-      "scheduled_start_adelaide": "2026-12-29T12:50:00+10:30",
+      "event_id": 36474780,
+      "event_name": "COROWA",
+      "market_id": "1.267319392",
+      "market_name": "R6 1400m Hcap",
+      "scheduled_start_utc": "2026-12-29T03:40:00+00:00",
+      "scheduled_start_adelaide": "2026-12-29T14:10:00+10:30",
       "capture_targets": {
-        "T-30": "2026-12-29T01:50:00+00:00",
-        "T-15": "2026-12-29T02:05:00+00:00",
-        "T-10": "2026-12-29T02:10:00+00:00",
-        "T-5": "2026-12-29T02:15:00+00:00",
-        "T-1": "2026-12-29T02:19:00+00:00"
+        "T-30": "2026-12-29T03:10:00+00:00",
+        "T-15": "2026-12-29T03:25:00+00:00",
+        "T-10": "2026-12-29T03:30:00+00:00",
+        "T-5": "2026-12-29T03:35:00+00:00",
+        "T-1": "2026-12-29T03:39:00+00:00"
+      }
+    },
+    {
+      "event_id": 36474780,
+      "event_name": "COROWA",
+      "market_id": "1.267319395",
+      "market_name": "R7 1200m Hcap",
+      "scheduled_start_utc": "2026-12-29T04:10:00+00:00",
+      "scheduled_start_adelaide": "2026-12-29T14:40:00+10:30",
+      "capture_targets": {
+        "T-30": "2026-12-29T03:40:00+00:00",
+        "T-15": "2026-12-29T03:55:00+00:00",
+        "T-10": "2026-12-29T04:00:00+00:00",
+        "T-5": "2026-12-29T04:05:00+00:00",
+        "T-1": "2026-12-29T04:09:00+00:00"
       }
     },
     {
       "event_id": 36474785,
       "event_name": "GOSFORD",
-      "market_id": "1.267319401",
-      "market_name": "R2 1600m CL1",
+      "market_id": "1.267319398",
+      "market_name": "R1 1100m Mdn",
       "scheduled_start_utc": "2026-12-29T02:55:00+00:00",
       "scheduled_start_adelaide": "2026-12-29T13:25:00+10:30",
       "capture_targets": {
@@ -226,8 +211,8 @@
     {
       "event_id": 36474785,
       "event_name": "GOSFORD",
-      "market_id": "1.267319404",
-      "market_name": "R3 1100m Mdn",
+      "market_id": "1.267319401",
+      "market_name": "R2 1600m CL1",
       "scheduled_start_utc": "2026-12-29T03:30:00+00:00",
       "scheduled_start_adelaide": "2026-12-29T14:00:00+10:30",
       "capture_targets": {
@@ -241,8 +226,8 @@
     {
       "event_id": 36474785,
       "event_name": "GOSFORD",
-      "market_id": "1.267319407",
-      "market_name": "R4 1200m CL4",
+      "market_id": "1.267319404",
+      "market_name": "R3 1100m Mdn",
       "scheduled_start_utc": "2026-12-29T04:05:00+00:00",
       "scheduled_start_adelaide": "2026-12-29T14:35:00+10:30",
       "capture_targets": {
@@ -256,8 +241,8 @@
     {
       "event_id": 36474785,
       "event_name": "GOSFORD",
-      "market_id": "1.267319410",
-      "market_name": "R5 1200m Listed",
+      "market_id": "1.267319407",
+      "market_name": "R4 1200m CL4",
       "scheduled_start_utc": "2026-12-29T04:40:00+00:00",
       "scheduled_start_adelaide": "2026-12-29T15:10:00+10:30",
       "capture_targets": {
@@ -271,8 +256,8 @@
     {
       "event_id": 36474785,
       "event_name": "GOSFORD",
-      "market_id": "1.267319413",
-      "market_name": "R6 1600m Grp3",
+      "market_id": "1.267319410",
+      "market_name": "R5 1200m Listed",
       "scheduled_start_utc": "2026-12-29T05:20:00+00:00",
       "scheduled_start_adelaide": "2026-12-29T15:50:00+10:30",
       "capture_targets": {
@@ -286,8 +271,8 @@
     {
       "event_id": 36474785,
       "event_name": "GOSFORD",
-      "market_id": "1.267319416",
-      "market_name": "R7 1000m Hcap",
+      "market_id": "1.267319413",
+      "market_name": "R6 1600m Grp3",
       "scheduled_start_utc": "2026-12-29T05:55:00+00:00",
       "scheduled_start_adelaide": "2026-12-29T16:25:00+10:30",
       "capture_targets": {
@@ -301,8 +286,8 @@
     {
       "event_id": 36474785,
       "event_name": "GOSFORD",
-      "market_id": "1.267319419",
-      "market_name": "R8 1000m Hcap",
+      "market_id": "1.267319416",
+      "market_name": "R7 1000m Hcap",
       "scheduled_start_utc": "2026-12-29T06:30:00+00:00",
       "scheduled_start_adelaide": "2026-12-29T17:00:00+10:30",
       "capture_targets": {
@@ -311,6 +296,21 @@
         "T-10": "2026-12-29T06:20:00+00:00",
         "T-5": "2026-12-29T06:25:00+00:00",
         "T-1": "2026-12-29T06:29:00+00:00"
+      }
+    },
+    {
+      "event_id": 36474785,
+      "event_name": "GOSFORD",
+      "market_id": "1.267319419",
+      "market_name": "R8 1000m Hcap",
+      "scheduled_start_utc": "2026-12-29T07:00:00+00:00",
+      "scheduled_start_adelaide": "2026-12-29T17:30:00+10:30",
+      "capture_targets": {
+        "T-30": "2026-12-29T06:30:00+00:00",
+        "T-15": "2026-12-29T06:45:00+00:00",
+        "T-10": "2026-12-29T06:50:00+00:00",
+        "T-5": "2026-12-29T06:55:00+00:00",
+        "T-1": "2026-12-29T06:59:00+00:00"
       }
     },
     {
