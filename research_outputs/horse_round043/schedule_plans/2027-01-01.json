@@ -3,7 +3,7 @@
   "capability": "HorseRacing.ScheduleAwarePreoffCapture",
   "mode": "SCHEDULE_AWARE",
   "target_date": "2027-01-01",
-  "generated_at_utc": "2026-12-31T23:39:40.448298+00:00",
+  "generated_at_utc": "2027-01-01T04:01:10.989661+00:00",
   "targets": [
     "T-30",
     "T-15",
@@ -48,14 +48,14 @@
       "event_name": "BURRUMBEET",
       "market_id": "1.267422113",
       "market_name": "R3 1350m Mdn",
-      "scheduled_start_utc": "2027-01-01T03:01:00+00:00",
-      "scheduled_start_adelaide": "2027-01-01T13:31:00+10:30",
+      "scheduled_start_utc": "2027-01-01T03:50:00+00:00",
+      "scheduled_start_adelaide": "2027-01-01T14:20:00+10:30",
       "capture_targets": {
-        "T-30": "2027-01-01T02:31:00+00:00",
-        "T-15": "2027-01-01T02:46:00+00:00",
-        "T-10": "2027-01-01T02:51:00+00:00",
-        "T-5": "2027-01-01T02:56:00+00:00",
-        "T-1": "2027-01-01T03:00:00+00:00"
+        "T-30": "2027-01-01T03:20:00+00:00",
+        "T-15": "2027-01-01T03:35:00+00:00",
+        "T-10": "2027-01-01T03:40:00+00:00",
+        "T-5": "2027-01-01T03:45:00+00:00",
+        "T-1": "2027-01-01T03:49:00+00:00"
       }
     },
     {
@@ -63,21 +63,6 @@
       "event_name": "BURRUMBEET",
       "market_id": "1.267422120",
       "market_name": "R4 1350m Hcap",
-      "scheduled_start_utc": "2027-01-01T03:36:00+00:00",
-      "scheduled_start_adelaide": "2027-01-01T14:06:00+10:30",
-      "capture_targets": {
-        "T-30": "2027-01-01T03:06:00+00:00",
-        "T-15": "2027-01-01T03:21:00+00:00",
-        "T-10": "2027-01-01T03:26:00+00:00",
-        "T-5": "2027-01-01T03:31:00+00:00",
-        "T-1": "2027-01-01T03:35:00+00:00"
-      }
-    },
-    {
-      "event_id": 36483254,
-      "event_name": "BURRUMBEET",
-      "market_id": "1.267422127",
-      "market_name": "R5 1350m Hcap",
       "scheduled_start_utc": "2027-01-01T04:16:00+00:00",
       "scheduled_start_adelaide": "2027-01-01T14:46:00+10:30",
       "capture_targets": {
@@ -91,8 +76,8 @@
     {
       "event_id": 36483254,
       "event_name": "BURRUMBEET",
-      "market_id": "1.267422134",
-      "market_name": "R6 1350m Hcap",
+      "market_id": "1.267422127",
+      "market_name": "R5 1350m Hcap",
       "scheduled_start_utc": "2027-01-01T04:56:00+00:00",
       "scheduled_start_adelaide": "2027-01-01T15:26:00+10:30",
       "capture_targets": {
@@ -106,8 +91,8 @@
     {
       "event_id": 36483254,
       "event_name": "BURRUMBEET",
-      "market_id": "1.267422141",
-      "market_name": "R7 1800m Hcap",
+      "market_id": "1.267422134",
+      "market_name": "R6 1350m Hcap",
       "scheduled_start_utc": "2027-01-01T05:36:00+00:00",
       "scheduled_start_adelaide": "2027-01-01T16:06:00+10:30",
       "capture_targets": {
@@ -121,8 +106,8 @@
     {
       "event_id": 36483254,
       "event_name": "BURRUMBEET",
-      "market_id": "1.267422148",
-      "market_name": "R8 1000m Hcap",
+      "market_id": "1.267422141",
+      "market_name": "R7 1800m Hcap",
       "scheduled_start_utc": "2027-01-01T06:16:00+00:00",
       "scheduled_start_adelaide": "2027-01-01T16:46:00+10:30",
       "capture_targets": {
@@ -131,6 +116,21 @@
         "T-10": "2027-01-01T06:06:00+00:00",
         "T-5": "2027-01-01T06:11:00+00:00",
         "T-1": "2027-01-01T06:15:00+00:00"
+      }
+    },
+    {
+      "event_id": 36483254,
+      "event_name": "BURRUMBEET",
+      "market_id": "1.267422148",
+      "market_name": "R8 1000m Hcap",
+      "scheduled_start_utc": "2027-01-01T06:46:00+00:00",
+      "scheduled_start_adelaide": "2027-01-01T17:16:00+10:30",
+      "capture_targets": {
+        "T-30": "2027-01-01T06:16:00+00:00",
+        "T-15": "2027-01-01T06:31:00+00:00",
+        "T-10": "2027-01-01T06:36:00+00:00",
+        "T-5": "2027-01-01T06:41:00+00:00",
+        "T-1": "2027-01-01T06:45:00+00:00"
       }
     },
     {
