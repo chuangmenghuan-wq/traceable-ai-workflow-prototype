@@ -4,7 +4,7 @@
   "status": "VALIDATED",
   "capture_mode": "SCHEDULE_AWARE_DAILY_ROLLOVER",
   "active_date": "2027-01-01",
-  "last_run_utc": "2027-01-01T04:06:02.249015+00:00",
+  "last_run_utc": "2027-01-01T12:33:31.814896+00:00",
   "schedule_plan": "research_outputs/horse_round043/schedule_plans/2027-01-01.json",
   "target_offsets_minutes": [
     30,
