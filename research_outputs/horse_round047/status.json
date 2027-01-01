@@ -6,8 +6,8 @@
   "real_betting_allowed": false,
   "strategy_tuning": false,
   "ledger_rows": 37,
-  "settled_rows": 36,
-  "pending_rows": 1,
+  "settled_rows": 37,
+  "pending_rows": 0,
   "dates_observed": [
     "2026-08-12",
     "2026-08-15",
@@ -99,17 +99,17 @@
     },
     "UNKNOWN": {
       "candidates": 9,
-      "settled": 8,
-      "pending": 1,
-      "lay_wins": 6,
+      "settled": 9,
+      "pending": 0,
+      "lay_wins": 7,
       "lay_losses": 2,
-      "profit_units": 1.3399999999999999,
-      "liability_units": 19.99,
+      "profit_units": 2.2699999999999996,
+      "liability_units": 22.639999999999997,
       "first_date": "2026-08-15",
       "last_date": "2027-01-01",
-      "lay_win_rate_pct": 75.0,
-      "pot_on_lay_stake_pct": 16.75,
-      "roi_on_liability_pct": 6.7033516758379195
+      "lay_win_rate_pct": 77.77777777777777,
+      "pot_on_lay_stake_pct": 25.222222222222214,
+      "roi_on_liability_pct": 10.02650176678445
     },
     "VIC": {
       "candidates": 14,
