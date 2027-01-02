@@ -20,7 +20,7 @@
     "status": "VALIDATED",
     "capture_mode": "SCHEDULE_AWARE_DAILY_ROLLOVER",
     "active_date": "2027-01-02",
-    "last_run_utc": "2027-01-02T01:29:24.792940+00:00",
+    "last_run_utc": "2027-01-02T08:05:23.557212+00:00",
     "schedule_plan": "research_outputs/horse_round043/schedule_plans/2027-01-02.json",
     "target_offsets_minutes": [
       30,
@@ -30,20 +30,22 @@
       1
     ],
     "today": {
-      "snapshot_count": 2,
-      "captured_market_count": 2,
+      "snapshot_count": 5,
+      "captured_market_count": 4,
       "target_capture_counts": {
-        "T-10": 1,
+        "T-1": 1,
+        "T-10": 2,
+        "T-15": 1,
         "T-30": 1
       }
     },
     "cumulative": {
-      "snapshot_count": 1257,
-      "captured_market_count": 936,
+      "snapshot_count": 1260,
+      "captured_market_count": 938,
       "target_capture_counts": {
-        "T-1": 218,
-        "T-10": 275,
-        "T-15": 257,
+        "T-1": 219,
+        "T-10": 276,
+        "T-15": 258,
         "T-30": 247,
         "T-5": 260
       },
